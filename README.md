@@ -28,5 +28,4 @@ Saya tertarik pada:
 Mengembangkan kemampuan pemrograman dan membangun proyek perangkat lunak yang bermanfaat.
 
 ## Kontak
-- LinkedIn: [Tambahkan link LinkedIn kamu]
-- GitHub: [Tambahkan link profil GitHub kamu]
+- LinkedIn: https://www.linkedin.com/in/mhd-alif-rofiansyah-siregar-b080b538b?utm_source=share_via&utm_content=profile&utm_medium=member_android
