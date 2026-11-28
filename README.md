@@ -1,4 +1,4 @@
-# Halo, saya Alif Siregar 👋
+# Halo, saya Mhd Alif Rofiansyah Siregar 👋
 
 ## Tentang Saya
 Saya adalah mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi yang sedang mempelajari pengembangan perangkat lunak.
